@@ -23,7 +23,7 @@
     <section id="home" class="hero">
       <div class="container">
         <div class="marquee">
-          <h2 class="marquee__text">Добро пожаловать!!!</h2>
+          <h2 class="marquee__text">Добро пожаловать!</h2>
         </div>
         <p>Это простая стартовая страница с базовым HTML, CSS и JavaScript.</p>
         <button id="greetBtn" class="btn">Нажми меня</button>
@@ -46,7 +46,47 @@
     </section>
   </main>
 
-  <footer class="footer">
+    <footer class="footer">
+    <!-- Дед Мороз с мешком подарков -->
+    <div id="santa" class="santa" aria-hidden="true">
+      <svg class="santa__svg" viewBox="0 0 80 110" width="80" height="110" xmlns="http://www.w3.org/2000/svg">
+        <!-- Мешок с подарками (за спиной) -->
+        <g class="santa__bag">
+          <path d="M52 70 Q50 62 56 60 Q64 58 70 64 Q76 72 72 82 Q68 90 60 90 Q54 88 52 82 Z" fill="#b45309"/>
+          <path d="M56 60 Q60 55 66 59" fill="none" stroke="#92400e" stroke-width="2"/>
+          <circle cx="60" cy="70" r="3" fill="#dc2626"/>
+          <circle cx="67" cy="76" r="3" fill="#16a34a"/>
+          <circle cx="57" cy="80" r="3" fill="#2563eb"/>
+        </g>
+        <!-- Ноги -->
+        <rect x="28" y="92" width="8" height="14" rx="2" fill="#1f2937"/>
+        <rect x="42" y="92" width="8" height="14" rx="2" fill="#1f2937"/>
+        <rect x="26" y="102" width="12" height="6" rx="2" fill="#111827"/>
+        <rect x="40" y="102" width="12" height="6" rx="2" fill="#111827"/>
+        <!-- Шуба -->
+        <path d="M24 48 Q24 40 34 40 L46 40 Q56 40 56 48 L54 94 Q40 98 26 94 Z" fill="#dc2626"/>
+        <!-- Рука -->
+        <path d="M24 54 Q16 60 18 74" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="18" cy="76" r="5" fill="#f8fafc"/>
+        <!-- Отделка шубы -->
+        <rect x="24" y="86" width="30" height="8" rx="3" fill="#f8fafc"/>
+        <rect x="38" y="42" width="3" height="50" fill="#f8fafc" opacity="0.85"/>
+        <!-- Помпон -->
+        <circle cx="40" cy="14" r="5" fill="#f8fafc"/>
+        <!-- Голова -->
+        <circle cx="40" cy="30" r="14" fill="#fde8d0"/>
+        <!-- Шапка -->
+        <path d="M26 26 Q26 12 40 12 Q54 12 54 26 Q47 20 40 20 Q33 20 26 26 Z" fill="#dc2626"/>
+        <rect x="26" y="24" width="28" height="6" rx="3" fill="#f8fafc"/>
+        <!-- Борода -->
+        <path d="M28 34 Q28 48 40 50 Q52 48 52 34 Q46 40 40 40 Q34 40 28 34 Z" fill="#f8fafc"/>
+        <!-- Глаза -->
+        <circle cx="35" cy="30" r="1.8" fill="#1f2937"/>
+        <circle cx="45" cy="30" r="1.8" fill="#1f2937"/>
+        <!-- Нос -->
+        <circle cx="40" cy="34" r="2.2" fill="#ef4444"/>
+      </svg>
+    </div>
     <div class="container">
       <p>&copy; <span id="year"></span> Мой сайт. Все права защищены.</p>
     </div>
