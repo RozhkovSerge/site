@@ -124,3 +124,33 @@ body {
   padding: 24px 0;
   font-size: 0.9rem;
 }
+/* Бегущая строка */
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  margin-bottom: 16px;
+}
+
+.marquee__text {
+  display: inline-block;
+  font-size: 2.5rem;
+  padding-left: 100%;
+  animation: marquee 8s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* Уважаем настройку "уменьшить движение" */
+@media (prefers-reduced-motion: reduce) {
+  .marquee__text {
+    animation: none;
+    padding-left: 0;
+  }
+}
